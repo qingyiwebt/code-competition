@@ -1,0 +1,13 @@
+/saves/*
+!/saves/.gitkeep
+
+/current/*
+!/current/prog.cpp
+!/current/output.case
+!/current/input.case
+!/current/output.actual
+!/current/note.md
+
+# you should build your helper by yourself
+/config.toml
+/j
